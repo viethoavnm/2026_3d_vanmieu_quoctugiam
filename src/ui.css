@@ -142,6 +142,16 @@ body[data-an] #tools { opacity: 1; background: none; backdrop-filter: none; -web
 #load { position: fixed; inset: 0; display: grid; place-items: center; padding: 28px; text-align: center; background: #cdbfab; color: #2a1f17; font-size: 16px; transition: opacity .9s, visibility .9s; }
 #load.done { opacity: 0; visibility: hidden; }
 
+/* phần giới thiệu bằng chữ: chỉ hiện khi trình duyệt không có WebGL 2 hoặc tắt JavaScript */
+#gioithieu { display: none; position: fixed; inset: 0; z-index: 4; overflow-y: auto; padding: 32px max(20px, calc(50vw - 340px)) 48px; background: #f0e7d6; color: #2a1f17; font-size: 17px; line-height: 1.6; }
+[data-khong3d] #gioithieu { display: block; }
+#gioithieu h1 { font-size: 30px; margin-bottom: 18px; }
+#gioithieu img { display: block; width: 100%; height: auto; border-radius: 12px; }
+#gioithieu h2 { margin: 28px 0 4px; font-size: 20px; line-height: 1.3; font-weight: 680; }
+#gioithieu p { margin: 0; text-wrap: pretty; }
+#gioithieu img + p { margin-top: 20px; }
+#gioithieu .nho { margin-top: 14px; padding: 12px 16px; border-radius: 10px; background: #e2d3ba; font-size: 15px; }
+
 @media (max-width: 760px) {
   #intro { top: max(12px, env(safe-area-inset-top)); left: 12px; right: 12px; width: auto; padding: 11px 14px 10px; }
   h1 { font-size: 18px; }

@@ -1,0 +1,9 @@
+[
+  {"id":"overview","name":"Toàn cảnh","text":"Văn Miếu dựng năm 1070 dưới thời vua Lý Thánh Tông. Sáu năm sau, vua Lý Nhân Tông lập Quốc Tử Giám ngay phía sau. Cả khu trải theo một trục từ Nam lên Bắc, đi qua năm lớp sân."},
+  {"id":"vanMieuMon","name":"Văn Miếu Môn","range":[-53,30],"text":"Cổng tam quan hai tầng, tầng trên treo chuông. Phía trước là bốn trụ nghi môn và hai bia Hạ Mã: ngày xưa ai qua đây cũng phải xuống ngựa."},
+  {"id":"daiTrungMon","name":"Đại Trung Môn","range":[30,90],"text":"Cổng thứ hai, ba gian lợp ngói mũi hài. Hai cửa nhỏ hai bên mang tên Thành Đức và Đạt Tài."},
+  {"id":"khueVan","name":"Khuê Văn Các","range":[90,118],"text":"Gác gỗ trên bốn trụ gạch, do Tổng trấn Bắc Thành Nguyễn Văn Thành cho dựng năm 1805. Bốn mặt có cửa tròn toả tia, gợi hình sao Khuê, vì sao chủ về văn chương."},
+  {"id":"thienQuang","name":"Giếng Thiên Quang","range":[118,158],"text":"Hai bên giếng là 82 bia tiến sĩ đặt trên lưng rùa đá, ghi các khoa thi từ năm 1442 đến 1779. UNESCO đã công nhận là di sản tư liệu thế giới."},
+  {"id":"daiThanh","name":"Đại Thành","range":[158,222],"text":"Khu thờ chính. Đại Bái Đường nhìn ra sân tế, phía sau là Thượng Điện thờ Khổng Tử, hai bên là Đông Vu và Tây Vu."},
+  {"id":"thaiHoc","name":"Thái Học","range":[222,315],"text":"Khởi công năm 1999 trên nền cũ của Quốc Tử Giám, gồm Tiền Đường, Hậu Đường, Tả Vu, Hữu Vu, lầu chuông và lầu trống."}
+]

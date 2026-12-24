@@ -4,7 +4,7 @@ Mô hình 3D khu di tích Văn Miếu – Quốc Tử Giám (Hà Nội) chạy n
 
 ![Toàn cảnh khu di tích giữa khu phố xung quanh](docs/toan-canh.jpg)
 
-🎬 [Xem đoạn phim giới thiệu 15 giây](phim/gioi-thieu-15s.mp4)
+🌐 [Mở mô hình trên web](https://quoctugiam.vercel.app/) · 🎬 [Xem đoạn phim giới thiệu 15 giây](phim/gioi-thieu-15s.mp4)
 
 ## Có gì trong mô hình
 
@@ -32,6 +32,12 @@ npm run build    # gói tất cả vào một tệp dist/index.html
 
 Tệp `dist/index.html` mở thẳng bằng trình duyệt được, không cần mạng.
 
+**Tên miền khi đưa lên mạng.** Ảnh thu nhỏ, canonical và `sitemap.xml` cần địa chỉ đầy đủ, mặc định là `https://quoctugiam.vercel.app/`. Đổi tên miền thì sửa `TEN_MIEN` trong `seo.js`, hoặc đặt biến khi build:
+
+```bash
+SITE_URL=https://ten-mien-cua-ban npm run build
+```
+
 **Phím tắt:** `H` ẩn hoặc hiện giao diện · `/` tìm bia · `←` `→` sang bia trước, bia sau · `Esc` quay lại.
 
 **Tham số trên địa chỉ:**
@@ -55,7 +61,8 @@ Công trình, cây cối, hoạ tiết bề mặt đều sinh bằng mã, không
 | `src/khupho.js` | Khu phố xung quanh |
 | `src/dao.js` | Máy quay tự bay |
 | `src/bia.js`, `matbia.js`, `tracuu.js` | Bia tiến sĩ và bảng tra cứu |
-| `src/data/` | Dữ liệu 82 khoa thi, văn bia chữ Hán, khu phố |
+| `src/data/` | Dữ liệu 82 khoa thi, văn bia chữ Hán, khu phố, lời giới thiệu từng khu |
+| `seo.js`, `public/` | Thẻ chia sẻ, dữ liệu có cấu trúc, robots, sitemap; ảnh thu nhỏ và biểu tượng |
 | `scripts/` | Kiểm thử, đo tốc độ, dựng dữ liệu khu phố |
 | `progress/`, `TIEU-CHI.md` | Ảnh từng bước dựng và tiêu chí nghiệm thu phần bia |
 
@@ -67,6 +74,16 @@ node scripts/check-troi.mjs doi       # hoặc di, bay, tay, dt, yen
 node scripts/check-bia.mjs bia        # hoặc bia-dt, tim, man, tuongphan
 node scripts/check-data.mjs
 ```
+
+Phần SEO kiểm trên bản build, còn ảnh thu nhỏ dựng lại từ chính sa bàn:
+
+```bash
+npm run build && npm run preview   # rồi ở cửa sổ khác:
+node scripts/check-seo.mjs
+node scripts/thumbnail.mjs            # cần npm run dev, ghi vào public/
+```
+
+Skill [`seo-audit`](https://github.com/coreyhaines31/marketingskills) (MIT, bản `52e78c7`) đặt sẵn trong `.claude/skills/`, gọi bằng `/seo-audit` trong Claude Code.
 
 ## Nguồn tư liệu
 

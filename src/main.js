@@ -18,7 +18,9 @@ await new Promise((r) => setTimeout(r, 40));
 const canvas = document.getElementById('scene'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let renderer;
 try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' }); } catch (e) {
-  document.getElementById('load').textContent = 'Trình duyệt này chưa bật WebGL 2 nên không dựng được sa bàn. Hãy thử Chrome, Edge, Firefox hoặc Safari bản mới.';
+  // không có WebGL 2 thì thay sa bàn bằng phần giới thiệu có sẵn trong trang
+  document.getElementById('gioithieu').prepend(document.querySelector('h1')); document.body.dataset.khong3d = '';
+  for (const id of ['scene', 'names', 'intro', 'bia', 'tools', 'plan', 'load']) document.getElementById(id).remove();
   throw e;
 }
 renderer.toneMapping = THREE.NoToneMapping; // tông màu do post.js đảm nhiệm
